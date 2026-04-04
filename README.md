@@ -71,7 +71,7 @@
 ###
 
 <div align="left">
-  <a href="www.linkedin.com/in/joaoaugustomsantana" target="_blank">
+  <a href="www.linkedin.com/in/joaoaugustomsantana">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="32" alt="linkedin logo"  />
   </a>
 </div>
@@ -91,6 +91,13 @@
 <div align="left">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Joao-augusto-moraes&radius=16&theme=redical&area=true&order=5" height="300" alt="activity-graph graph"  />
 </div>
+
+###
+
+<p align="left">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=herbertcarnaubadesouza&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=herbertcarnaubadesouza&layout=compact&theme=tokyonight" />
+</p>
 
 ###
 
