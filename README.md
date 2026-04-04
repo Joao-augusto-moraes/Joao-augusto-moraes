@@ -88,16 +88,12 @@
 
 ###
 
-<div align="center">
+<div align="left">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Joao-augusto-moraes&radius=16&theme=redical&area=true&order=5" height="300" alt="activity-graph graph"  />
 </div>
 
 ###
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Joao-augusto-moraes/Joao-augusto-moraes/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Joao-augusto-moraes/Joao-augusto-moraes/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Joao-augusto-moraes/Joao-augusto-moraes/output/pacman-contribution-graph.svg">
-</picture>
+<img src="https://raw.githubusercontent.com/Joao-augusto-moraes/Joao-augusto-moraes/output/snake.svg" alt="Snake animation" />
 
 ###
