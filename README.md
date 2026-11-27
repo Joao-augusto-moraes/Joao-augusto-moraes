@@ -20,9 +20,9 @@ Trabalho na ponte entre <b>negócio, tecnologia e operação</b>. No dia a dia c
 | Projeto | O que é | Stack |
 |---|---|---|
 | [Estoque Scanner](https://github.com/Joao-augusto-moraes/Estoque-Scanner) | Controle de estoque que transforma a câmera do celular em leitor de código de barras, com relatórios em Excel e PDF | Next.js · TypeScript · Drizzle · SQL |
-| [trabalho-devops](https://github.com/Joao-augusto-moraes/trabalho-devops) | CRUD em Python containerizado, com testes e pipeline de CI/CD | Python · Docker · GitHub Actions |
-| [Sistema de Financiamento](https://github.com/Joao-augusto-moraes/Sistema_de_financiamento_JAVA) | Simulador de financiamento orientado a objetos | Java |
-| [SQL-PROJECT](https://github.com/Joao-augusto-moraes/SQL-PROJECT) | Modelagem e consultas de banco de dados relacional | SQL |
+| [python-crud-ci-cd](https://github.com/Joao-augusto-moraes/python-crud-ci-cd) | CRUD em Python containerizado, com testes e pipeline de CI/CD | Python · Docker · GitHub Actions |
+| [Mortgage Simulator](https://github.com/Joao-augusto-moraes/mortgage-simulator-java) | Simulador de financiamento orientado a objetos | Java |
+| [wine-store-database-mysql](https://github.com/Joao-augusto-moraes/wine-store-database-mysql) | Modelagem e consultas de banco de dados relacional | SQL |
 
 ### 🛠️ Ferramentas e tecnologias
 
