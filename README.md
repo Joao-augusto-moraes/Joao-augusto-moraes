@@ -1,106 +1,70 @@
-<h1 align="left">👋 Olá, eu sou João Augusto</h1>
+<h1 align="left">Olá, eu sou o João Augusto 👋</h1>
 
-###
+<p align="left">
+<b>Analista de Produto (Hardware & Software) no Akiyama Group</b> · Estudante de Análise e Desenvolvimento de Sistemas na PUCPR · Curitiba, PR
+</p>
 
-<h4 align="left">🎓 Estudante de Análise e Desenvolvimento de Sistemas (PUC-PR)<br>📦 Atuação em Produtos (Product Management)<br>💻 Background técnico em desenvolvimento de software<br><br>🚀 Sobre mim<br>Sou um profissional em início de carreira na área de Produto, com experiência prática em otimização de processos, integração de sistemas e apoio a decisões estratégicas.<br>Atualmente atuo com Product Management, conectando áreas de tecnologia, negócio e operação para gerar valor real através de produtos digitais.<br>Tenho um perfil híbrido:<br>📊 visão de negócio + 💻 base técnica</h4>
+<p align="left">
+Trabalho na ponte entre <b>negócio, tecnologia e operação</b>. No dia a dia cuido de frentes de produto de hardware, como portfólio, recertificação ANATEL e reporte de status para stakeholders. Fora do trabalho, construo produtos digitais usando IA como copiloto de desenvolvimento.
+</p>
 
-###
+### 🧭 O que eu faço
 
-<h3 align="left">Front End</h3>
+- **Produto:** discovery, PRD, JTBD, análise competitiva, métricas North Star e roadmap
+- **Hardware:** gestão de portfólio, certificação regulatória (ANATEL) e status report executivo
+- **IA aplicada:** automação de rotinas e desenvolvimento assistido por IA (Claude Code, agentes, MCP)
+- **Base técnica:** consigo ler, escrever e discutir código com o time de engenharia
 
-###
+### 🚀 Projetos em destaque
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [Estoque Scanner](https://github.com/Joao-augusto-moraes/Estoque-Scanner) | Controle de estoque que transforma a câmera do celular em leitor de código de barras, com relatórios em Excel e PDF | Next.js · TypeScript · Drizzle · SQL |
+| [trabalho-devops](https://github.com/Joao-augusto-moraes/trabalho-devops) | CRUD em Python containerizado, com testes e pipeline de CI/CD | Python · Docker · GitHub Actions |
+| [Sistema de Financiamento](https://github.com/Joao-augusto-moraes/Sistema_de_financiamento_JAVA) | Simulador de financiamento orientado a objetos | Java |
+| [SQL-PROJECT](https://github.com/Joao-augusto-moraes/SQL-PROJECT) | Modelagem e consultas de banco de dados relacional | SQL |
+
+### 🛠️ Ferramentas e tecnologias
+
+**Produto e gestão**
 
 <div align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge" height="30" alt="javascript logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white&style=for-the-badge" height="30" alt="angularjs logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=black&style=for-the-badge" height="30" alt="vuejs logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/Bulma-00D1B2?logo=bulma&logoColor=black&style=for-the-badge" height="30" alt="bulma logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white&style=for-the-badge" height="30" alt="bootstrap logo"  />
+  <img src="https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white&style=for-the-badge" height="28" alt="Notion" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white&style=for-the-badge" height="28" alt="Figma" />
+  <img src="https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white&style=for-the-badge" height="28" alt="Claude" />
 </div>
 
-###
-
-<h3 align="left">Back End</h3>
-
-###
+**Desenvolvimento**
 
 <div align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" height="33" alt="python logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=for-the-badge" height="33" alt="nodejs logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge" height="33" alt="mysql logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge" height="33" alt="postgresql logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white&style=for-the-badge" height="33" alt="cplusplus logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/Spring-6DB33F?logo=spring&logoColor=black&style=for-the-badge" height="33" alt="spring logo"  />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge" height="28" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=for-the-badge" height="28" alt="Next.js" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge" height="28" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" height="28" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=for-the-badge" height="28" alt="Java" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge" height="28" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge" height="28" alt="MySQL" />
 </div>
 
-###
-
-<h3 align="left">DevOps</h3>
-
-###
+**DevOps**
 
 <div align="left">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=for-the-badge" height="34" alt="kubernetes logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge" height="34" alt="docker logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/Google Cloud-4285F4?logo=googlecloud&logoColor=white&style=for-the-badge" height="34" alt="googlecloud logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/Red Hat-EE0000?logo=redhat&logoColor=white&style=for-the-badge" height="34" alt="redhat logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white&style=for-the-badge" height="34" alt="figma logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge" height="34" alt="git logo"  />
-  <img width="11" />
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=black&style=for-the-badge" height="34" alt="gitlab logo"  />
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge" height="28" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white&style=for-the-badge" height="28" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge" height="28" alt="Git" />
 </div>
 
-###
-
-<h3 align="left">📍Find Me</h3>
-
-###
+### 📍 Vamos conversar
 
 <div align="left">
-  <a href="www.linkedin.com/in/joaoaugustomsantana">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="32" alt="linkedin logo"  />
+  <a href="https://www.linkedin.com/in/joaoaugustomsantana">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" height="30" alt="LinkedIn" />
   </a>
 </div>
 
-###
-
-<h3 align="left">🎯GitHub Stats</h3>
-
-###
-
-<div align="left">
-  <img src="https://streak-stats.demolab.com?user=Joao-augusto-moraes&locale=pt-br&mode=daily&theme=radical&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-</div>
-
-###
-
-<div align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Joao-augusto-moraes&radius=16&theme=redical&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
-
-###
+### 📊 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=herbertcarnaubadesouza&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=herbertcarnaubadesouza&layout=compact&theme=tokyonight" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Joao-augusto-moraes&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joao-augusto-moraes&layout=compact&theme=tokyonight" alt="Top linguagens" />
 </p>
-
-###
-
-<img src="https://raw.githubusercontent.com/Joao-augusto-moraes/Joao-augusto-moraes/output/snake.svg" alt="Snake animation" />
-
-###
